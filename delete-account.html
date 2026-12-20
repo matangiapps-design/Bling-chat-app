@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Delete Your Account – Bling Chat</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --page: #f5f6fa;
+        --surface: #fff;
+        --text: #202334;
+        --muted: #606579;
+        --border: #d9dce6;
+        --accent: #6546d7;
+        --accent-hover: #5134bd;
+        --focus: #8d78f0;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --page: #14151b;
+          --surface: #20212a;
+          --text: #f2f1f8;
+          --muted: #b7b7c5;
+          --border: #41424f;
+          --accent: #a895ff;
+          --accent-hover: #c1b4ff;
+          --focus: #c1b4ff;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        padding: 32px 16px;
+        background: var(--page);
+        color: var(--text);
+        font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        width: min(100%, 680px);
+        margin: 0 auto;
+        padding: clamp(24px, 6vw, 48px);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        background: var(--surface);
+        box-shadow: 0 12px 40px rgb(0 0 0 / 8%);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.75rem, 6vw, 2.4rem);
+        line-height: 1.2;
+        letter-spacing: -0.035em;
+      }
+
+      h2 {
+        margin: 28px 0 8px;
+        font-size: 1.15rem;
+      }
+
+      p,
+      ul {
+        margin: 8px 0;
+      }
+
+      .byline,
+      .muted {
+        color: var(--muted);
+      }
+
+      .byline {
+        margin: 8px 0 24px;
+      }
+
+      ul {
+        padding-left: 1.3rem;
+      }
+
+      li + li {
+        margin-top: 4px;
+      }
+
+      form {
+        margin-top: 24px;
+      }
+
+      .field {
+        margin-top: 18px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 650;
+      }
+
+      input[type="text"],
+      textarea {
+        display: block;
+        width: 100%;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 12px 14px;
+        background: var(--page);
+        color: var(--text);
+        font: inherit;
+      }
+
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+
+      input:focus-visible,
+      textarea:focus-visible,
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid var(--focus);
+        outline-offset: 3px;
+      }
+
+      .confirmation {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        margin: 20px 0;
+      }
+
+      .confirmation input {
+        flex: 0 0 auto;
+        width: 18px;
+        height: 18px;
+        margin: 4px 0 0;
+        accent-color: var(--accent);
+      }
+
+      .confirmation label {
+        margin: 0;
+        font-weight: 500;
+      }
+
+      button {
+        width: 100%;
+        border: 0;
+        border-radius: 10px;
+        padding: 13px 18px;
+        background: var(--accent);
+        color: #fff;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: var(--accent-hover);
+      }
+
+      footer {
+        margin-top: 32px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      footer p + p {
+        margin-top: 4px;
+      }
+
+      a {
+        color: var(--accent);
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Delete Your Account – Bling Chat</h1>
+        <p class="byline">by Matangi Design</p>
+      </header>
+
+      <p>Use this form to request deletion of your Bling Chat account and associated data.</p>
+
+      <h2>Data that will be deleted</h2>
+      <ul>
+        <li>Your profile and login information</li>
+        <li>Your messages and media</li>
+      </ul>
+
+      <h2>Data that may be retained</h2>
+      <p>Security and legal logs may be kept for a limited time when required for security or legal purposes.</p>
+
+      <h2>Before you submit</h2>
+      <p>Deletion is completed within 30 days of your request and cannot be undone.</p>
+
+      <h2>Request account deletion</h2>
+      <form id="deletion-form">
+        <div class="field">
+          <label for="account">Account email or username</label>
+          <input id="account" name="account" type="text" autocomplete="username" required>
+        </div>
+
+        <div class="field">
+          <label for="reason">Reason <span class="muted">(optional)</span></label>
+          <textarea id="reason" name="reason"></textarea>
+        </div>
+
+        <div class="confirmation">
+          <input id="confirm-deletion" name="confirm-deletion" type="checkbox" required>
+          <label for="confirm-deletion">I understand my account and data will be permanently deleted</label>
+        </div>
+
+        <button type="submit">Request account deletion</button>
+      </form>
+
+      <footer>
+        <p>Contact: <a href="mailto:Billionairemanas01@gmail.com">Billionairemanas01@gmail.com</a></p>
+        <p>© Matangi Design</p>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("deletion-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const account = document.getElementById("account").value.trim();
+        const reason = document.getElementById("reason").value.trim() || "Not provided";
+        const body = `Account: ${account}\nReason: ${reason}`;
+        const mailto = `mailto:Billionairemanas01@gmail.com?subject=${encodeURIComponent("Bling Chat – Account Deletion Request")}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailto;
+      });
+    </script>
+  </body>
+</html>
